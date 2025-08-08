@@ -1,0 +1,83 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+body {
+  font-family: "Helvetica Neue", Helvetica, Arial, sans-serif;
+  line-height: 1.6;
+  color: #2f4470;
+  padding: 2rem;
+  max-width: 900px;
+  margin: auto;
+  font-family: 'Overpass', sans-serif;
+  font-weight: 400; 
+  background: linear-gradient(90180deg, #fafffc, #d7ddec);
+}
+
+header {
+  margin-bottom: 2rem;
+  text-align: center;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+  border: 6px double #ffffff;
+  padding: 0.5rem 1rem;
+  border-radius: 8px;
+  background-color: #1f3144;
+}
+
+header h1 {
+  font-size: 2.5rem;
+  color: #ffffff;
+}
+
+.subtitle {
+  font-size: 1rem;
+ text-align: center;
+  color: #d8e4e5;
+  margin-top: 0.5rem;
+}
+
+h2 {
+  font-size: 1.5rem;
+  color: #34495e;
+  margin-top: 2rem;
+  border-bottom: 2px solid #808fa0;
+  padding-bottom: 0.25rem;
+  font-family: "Libertinus Sans", sans-serif;
+  font-weight: 700;
+  font-style: normal;
+}
+
+h3 {
+  font-size: 1.1rem;
+  color: #294666;
+  margin-top: 1rem;
+  margin-bottom: 0.25rem;
+}
+
+p {
+  margin-bottom: 1rem;
+  text-align: justify;
+}
+
+/*link*/
+a {
+  color: #2980b9;
+  text-decoration: none;
+}
+
+a:hover {
+  text-decoration: underline;
+}
+
+footer {
+  text-align: center;
+  margin-top: 3rem;
+  font-size: 0.9rem;
+  color: #999;
+  border-top: 1px solid #ddd;
+  padding-top: 1rem;
+}
